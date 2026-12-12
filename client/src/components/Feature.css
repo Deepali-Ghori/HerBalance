@@ -1,0 +1,20 @@
+.feature-card {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(88, 59, 80, 0.12);
+}
+
+.feature-card h3 {
+  color: #583B50;
+}
+
+.feature-card p {
+  color: #666;
+}

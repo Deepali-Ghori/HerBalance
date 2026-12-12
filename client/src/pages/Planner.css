@@ -1,0 +1,924 @@
+
+.planner-page {
+  min-height: 100vh;
+  background: #FFF9F6;
+  padding: 45px 6%;
+  color: #583B50;
+  box-sizing: border-box;
+}
+
+.planner-container {
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.planner-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.planner-eyebrow {
+  color: #BD6E8C;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.planner-header h1 {
+  font-size: 34px;
+  margin: 12px 0;
+}
+
+.planner-header p {
+  color: #806979;
+  line-height: 1.6;
+}
+
+.planner-progress {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.planner-progress span {
+  padding: 9px 14px;
+  border-radius: 20px;
+  background: #F3E8ED;
+  color: #927C89;
+  font-size: 13px;
+}
+
+.planner-progress span.active {
+  background: #F8D8DE;
+  color: #583B50;
+  font-weight: 700;
+}
+
+.planner-card {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(88, 59, 80, 0.07);
+}
+
+.planner-card h2 {
+  margin-top: 0;
+  font-size: 25px;
+}
+
+.planner-card > p {
+  color: #806979;
+  line-height: 1.6;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 25px 0;
+}
+
+.category-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 12px;
+  padding: 20px;
+  border: 1px solid #E9DCE3;
+  border-radius: 14px;
+  background: #FFFCFB;
+  color: #583B50;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.category-card:hover {
+  border-color: #BD6E8C;
+  transform: translateY(-2px);
+}
+
+.category-card.selected {
+  background: #FFF2F5;
+  border: 2px solid #BD6E8C;
+}
+
+.category-icon {
+  font-size: 30px;
+}
+
+.category-title {
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.category-description {
+  color: #806979;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.category-check {
+  font-size: 13px;
+  font-weight: 700;
+  color: #BD6E8C;
+}
+
+.planner-button,
+.secondary-button {
+  padding: 13px 22px;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+}
+
+.planner-button {
+  background: #BD6E8C;
+  color: white;
+}
+
+.planner-button:hover {
+  background: #A95878;
+}
+
+.planner-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.secondary-button {
+  background: #F3E8ED;
+  color: #583B50;
+}
+
+.planner-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.responsibility-section {
+  margin-top: 25px;
+  padding: 20px;
+  background: #FFFAFC;
+  border: 1px solid #F0E2E8;
+  border-radius: 12px;
+}
+
+.responsibility-section h3 {
+  margin-top: 0;
+  font-size: 19px;
+}
+
+.responsibility-section p {
+  color: #806979;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.responsibility-section textarea,
+.full-label textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #E4D5DE;
+  border-radius: 9px;
+  font: inherit;
+  color: #583B50;
+  background: white;
+  resize: vertical;
+  margin-top: 10px;
+}
+
+.household-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 15px 0;
+}
+
+.household-option {
+  background: #F8D8DE;
+  color: #583B50;
+  padding: 8px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.routine-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin: 25px 0;
+}
+
+.routine-grid label,
+.full-label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-weight: 600;
+}
+
+.routine-grid input {
+  padding: 12px;
+  border: 1px solid #E4D5DE;
+  border-radius: 9px;
+  font: inherit;
+  color: #583B50;
+}
+
+.full-label {
+  margin-top: 20px;
+}
+
+.planner-error {
+  background: #FCE8E8;
+  color: #9B3434;
+  padding: 12px 16px;
+  border-radius: 9px;
+  margin-bottom: 18px;
+}
+
+.success-card {
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .planner-page {
+    padding: 30px 5%;
+  }
+
+  .planner-header h1 {
+    font-size: 27px;
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .planner-card {
+    padding: 20px;
+  }
+
+  .routine-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.review-category {
+  margin-top: 28px;
+}
+
+.review-category h3 {
+  color: #583B50;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #E9DCE3;
+}
+
+.review-task {
+  background: #FFFAFC;
+  border: 1px solid #F0E2E8;
+  border-radius: 12px;
+  padding: 18px;
+  margin: 14px 0;
+}
+
+.review-task label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.review-task input,
+.review-task select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px;
+  border: 1px solid #E4D5DE;
+  border-radius: 8px;
+  background: white;
+  color: #583B50;
+  font: inherit;
+}
+
+.review-fields {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.review-meta {
+  color: #806979;
+  font-size: 13px;
+  margin-bottom: 0;
+}
+
+.commitment-item {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  background: #F8D8DE;
+  padding: 13px;
+  border-radius: 9px;
+  margin: 10px 0;
+}
+
+.commitment-item small {
+  width: 100%;
+  color: #806979;
+}
+
+@media (max-width: 700px) {
+  .review-fields {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Timetable planning */
+
+.planner-warning {
+  background: #fff4e5;
+  color: #80552a;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin: 12px 0;
+}
+
+.schedule-results {
+  margin-top: 35px;
+}
+
+.schedule-day {
+  background: #fff9f6;
+  border: 1px solid #f0dce3;
+  border-radius: 14px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.schedule-day h3 {
+  color: #583b50;
+  margin-bottom: 18px;
+}
+
+.schedule-events {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.schedule-event {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 13px 15px;
+  background: white;
+  border-left: 4px solid #bd6e8c;
+  border-radius: 9px;
+}
+
+.schedule-event strong,
+.schedule-event small {
+  display: block;
+}
+
+.schedule-event small {
+  color: #8b7181;
+  margin-top: 4px;
+  text-transform: capitalize;
+}
+
+.schedule-event > span {
+  color: #583b50;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.schedule-sleep {
+  border-left-color: #9b91b9;
+}
+
+.schedule-meal {
+  border-left-color: #d9a45c;
+}
+
+.schedule-commitment,
+.schedule-work-hours {
+  border-left-color: #789b9a;
+}
+
+.schedule-routine {
+  border-left-color: #bd9b82;
+}
+
+.schedule-total {
+  color: #765c6e;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.postponed-section {
+  margin-top: 28px;
+}
+
+.postponed-task {
+  padding: 14px;
+  border: 1px solid #f0dce3;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.postponed-task strong,
+.postponed-task span {
+  display: inline-block;
+  margin-right: 12px;
+}
+
+.postponed-task span {
+  color: #8b7181;
+  font-size: 13px;
+}
+
+.postponed-task p {
+  color: #765c6e;
+  margin-top: 7px;
+}
+
+@media (max-width: 600px) {
+  .schedule-event {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .schedule-event > span {
+    white-space: normal;
+  }
+}
+
+/* ===== Planner Progress ===== */
+
+.planner-progress {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 30px 0;
+}
+
+.planner-progress span {
+  padding: 10px 15px;
+  border-radius: 25px;
+  background: #f3e8ed;
+  color: #927487;
+  font-size: 13px;
+}
+
+.planner-progress span.active {
+  background: #583B50;
+  color: white;
+}
+
+/* ===== Planner Cards ===== */
+
+.planner-card {
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 5px 25px rgba(88, 59, 80, 0.07);
+  margin-bottom: 30px;
+}
+
+.planner-card h2 {
+  color: #583B50;
+  margin-bottom: 12px;
+}
+
+.planner-card > p {
+  color: #806b7b;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+/* ===== Category Cards ===== */
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin: 30px 0;
+}
+
+.category-card {
+  border: 2px solid #f0dce4;
+  border-radius: 15px;
+  padding: 25px 18px;
+  background: #fffafc;
+  color: #583B50;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.category-card:hover,
+.category-card.selected {
+  border-color: #BD6E8C;
+  background: #F8D8DE;
+}
+
+.category-icon {
+  font-size: 32px;
+}
+
+.category-card h3 {
+  margin: 12px 0 8px;
+}
+
+.category-card p {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.category-card > span:last-child {
+  display: inline-block;
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+/* ===== Form Fields ===== */
+
+.planner-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 22px 0;
+}
+
+.planner-input-group label {
+  color: #583B50;
+  font-weight: 600;
+}
+
+.planner-input-group input,
+.planner-input-group textarea,
+.planner-input-group select,
+.review-task-fields input,
+.review-task-fields select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #e5cbd7;
+  border-radius: 9px;
+  background: #fff;
+  color: #583B50;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+.planner-input-group textarea {
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.planner-input-group small {
+  color: #927487;
+  line-height: 1.5;
+}
+
+.routine-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+/* ===== Health Questionnaire ===== */
+
+.health-questionnaire {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin: 25px 0;
+}
+
+.health-questionnaire label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-weight: 600;
+  color: #583B50;
+}
+
+.health-questionnaire input,
+.health-questionnaire select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e5cbd7;
+  border-radius: 8px;
+  background: #fff;
+  color: #583B50;
+  box-sizing: border-box;
+}
+
+.health-questionnaire input[type="range"] {
+  padding: 0;
+  accent-color: #BD6E8C;
+}
+
+/* ===== Review Tasks ===== */
+
+.review-task-card {
+  padding: 22px;
+  margin: 20px 0;
+  border: 1px solid #f0dce4;
+  border-radius: 13px;
+  background: #fffafc;
+}
+
+.review-task-card h3 {
+  color: #583B50;
+  margin-bottom: 20px;
+}
+
+.review-task-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.review-task-fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #583B50;
+  font-weight: 600;
+}
+
+.commitments-section {
+  margin: 25px 0;
+}
+
+.commitment-item {
+  padding: 12px;
+  margin: 10px 0;
+  background: #fff4f7;
+  border-radius: 8px;
+  color: #583B50;
+}
+
+/* ===== Buttons ===== */
+
+.planner-button-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.planner-primary-btn,
+.planner-secondary-btn {
+  padding: 13px 25px;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.planner-primary-btn {
+  background: #583B50;
+  color: white;
+  border: 1px solid #583B50;
+}
+
+.planner-primary-btn:hover {
+  background: #BD6E8C;
+  border-color: #BD6E8C;
+}
+
+.planner-secondary-btn {
+  background: white;
+  color: #583B50;
+  border: 1px solid #BD6E8C;
+}
+
+.planner-secondary-btn:hover {
+  background: #F8D8DE;
+}
+
+.planner-primary-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ===== Messages ===== */
+
+.planner-error,
+.planner-success {
+  padding: 14px 18px;
+  border-radius: 9px;
+  margin: 18px 0;
+}
+
+.planner-error {
+  background: #fff0f0;
+  color: #a33c3c;
+}
+
+.planner-success {
+  background: #edf8ef;
+  color: #397447;
+}
+
+/* ===== Generated Timetable ===== */
+
+.generated-timetable {
+  margin-top: 35px;
+}
+
+.generated-timetable h2 {
+  margin-bottom: 22px;
+}
+
+.schedule-item {
+  display: flex;
+  gap: 20px;
+  padding: 18px;
+  margin-bottom: 13px;
+  border-left: 4px solid #BD6E8C;
+  border-radius: 9px;
+  background: #fff8fa;
+}
+
+.schedule-time {
+  min-width: 125px;
+  font-weight: 700;
+  color: #BD6E8C;
+}
+
+.schedule-details h3 {
+  color: #583B50;
+  margin: 0 0 7px;
+}
+
+.schedule-details p {
+  color: #806b7b;
+  margin: 6px 0;
+}
+
+.schedule-details span {
+  font-size: 13px;
+  color: #BD6E8C;
+}
+
+.planner-warning-section,
+.postponed-section {
+  padding: 20px;
+  margin-top: 22px;
+  border-radius: 12px;
+  background: #fff4e8;
+  color: #76552e;
+}
+
+.planner-wellbeing-note {
+  margin-top: 25px;
+  padding: 18px;
+  border-radius: 10px;
+  background: #F8D8DE;
+  color: #583B50;
+  line-height: 1.6;
+}
+
+/* ===== Responsive Design ===== */
+
+@media (max-width: 700px) {
+  .planner-card {
+    padding: 22px;
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .routine-grid,
+  .health-questionnaire,
+  .review-task-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .planner-button-row {
+    flex-direction: column;
+  }
+
+  .planner-button-row button {
+    width: 100%;
+  }
+
+  .schedule-item {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+/* WELLNESS FOCUS */
+
+.wellness-focus-section {
+  margin-top: 32px;
+  padding: 25px;
+  background: #fff9f6;
+  border: 1px solid #f0d9e1;
+  border-radius: 16px;
+}
+
+.wellness-focus-section h2 {
+  color: #583b50;
+  margin-bottom: 12px;
+}
+
+.wellness-focus-headline {
+  color: #bd6e8c;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.wellness-observations,
+.wellness-priorities {
+  margin-top: 20px;
+}
+
+.wellness-observations h3,
+.wellness-priorities h3 {
+  color: #583b50;
+  margin-bottom: 12px;
+}
+
+.wellness-observations p {
+  margin: 8px 0;
+  line-height: 1.6;
+  color: #594c55;
+}
+
+.wellness-priority-card {
+  background: #ffffff;
+  border: 1px solid #f0d9e1;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.wellness-priority-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.wellness-priority-heading h4 {
+  color: #583b50;
+  margin: 0;
+}
+
+.wellness-priority-heading span {
+  color: #bd6e8c;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.wellness-priority-card p {
+  color: #594c55;
+  line-height: 1.6;
+  margin: 8px 0;
+}
+
+.planner-wellbeing-note {
+  margin-top: 24px;
+  padding: 16px;
+  border-radius: 12px;
+  background: #fff1f3;
+  color: #583b50;
+  line-height: 1.6;
+}
+/* .my-tasks-navigation {
+  display: flex !important;
+  justify-content: center;
+  margin: 25px 0;
+  width: 100%;
+}
+
+.my-tasks-navigation button {
+  display: inline-block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  min-width: 200px;
+  cursor: pointer;
+} */

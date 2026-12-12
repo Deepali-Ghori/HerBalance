@@ -1,0 +1,60 @@
+
+.health-form {
+  width: 100%;
+}
+
+.health-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.health-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.health-field label {
+  color: #583B50;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.health-field input,
+.health-field select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #E7D8E0;
+  border-radius: 9px;
+  background: #fff;
+  color: #583B50;
+  font-size: 14px;
+  outline: none;
+}
+
+.health-field input:focus,
+.health-field select:focus {
+  border-color: #BD6E8C;
+}
+
+.health-submit {
+  margin-top: 20px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 9px;
+  background: #583B50;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.health-submit:hover {
+  background: #BD6E8C;
+}
+
+@media (max-width: 600px) {
+  .health-grid {
+    grid-template-columns: 1fr;
+  }
+}

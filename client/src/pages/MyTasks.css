@@ -1,0 +1,597 @@
+
+/* ---------------- MAIN PAGE ---------------- */
+
+.my-tasks-page {
+  min-height: 100vh;
+  padding: 55px 8%;
+  background: #fff9f6;
+  color: #583b50;
+}
+
+.tasks-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+.tasks-eyebrow {
+  color: #bd6e8c;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.tasks-header h1 {
+  font-size: 32px;
+  margin: 10px 0;
+}
+
+.tasks-subtitle {
+  color: #806b79;
+  margin: 0;
+}
+
+.create-plan-button {
+  display: inline-block;
+  background: #583b50;
+  color: white;
+  text-decoration: none;
+  padding: 13px 22px;
+  border-radius: 9px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: 0.2s ease;
+}
+
+.create-plan-button:hover {
+  background: #bd6e8c;
+}
+
+/* ---------------- MESSAGES ---------------- */
+
+.tasks-error,
+.tasks-success {
+  padding: 13px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.tasks-error {
+  background: #fff0f0;
+  border: 1px solid #f1cccc;
+  color: #a13f3f;
+}
+
+.tasks-success {
+  background: #eff8ef;
+  border: 1px solid #cce5cc;
+  color: #397346;
+}
+
+/* ---------------- WELLNESS FOCUS ---------------- */
+
+.wellness-focus-section,
+.postponed-section {
+  background: white;
+  border: 1px solid #f0e2e7;
+  border-radius: 14px;
+  padding: 25px;
+  margin-bottom: 35px;
+}
+
+.section-heading {
+  margin-bottom: 25px;
+}
+
+.section-heading h2 {
+  font-size: 24px;
+  margin: 8px 0;
+  color: #583b50;
+}
+
+.section-heading > p:last-child {
+  color: #806b79;
+  font-size: 14px;
+  margin: 8px 0 0;
+}
+
+.wellness-group {
+  margin-top: 25px;
+}
+
+.wellness-group h3 {
+  font-size: 16px;
+  margin-bottom: 14px;
+  color: #583b50;
+}
+
+.wellness-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 17px;
+  margin-bottom: 12px;
+  background: #fff9f6;
+  border: 1px solid #f0e2e7;
+  border-radius: 10px;
+}
+
+.wellness-information {
+  flex: 1;
+}
+
+.wellness-information h4 {
+  margin: 0 0 7px;
+  font-size: 15px;
+}
+
+.wellness-information p {
+  margin: 0;
+  color: #806b79;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.wellness-address-button,
+.wellness-reactivate-button {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  font-weight: 600;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  white-space: nowrap;
+}
+
+.wellness-address-button {
+  background: #583b50;
+  color: white;
+}
+
+.wellness-address-button:hover {
+  background: #bd6e8c;
+}
+
+.wellness-reactivate-button {
+  background: #f8d8de;
+  color: #583b50;
+}
+
+.wellness-reactivate-button:hover {
+  background: #efbdca;
+}
+
+.wellness-address-button:disabled,
+.wellness-reactivate-button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+.wellness-addressed {
+  background: #faf7f8;
+  opacity: 0.8;
+}
+
+.addressed-wellness-group h3 {
+  color: #987b8c;
+}
+
+/* ---------------- PLAN TABS ---------------- */
+
+.plan-tabs {
+  display: flex;
+  gap: 12px;
+  border-bottom: 1px solid #eadce2;
+  margin-bottom: 25px;
+}
+
+.plan-tabs button {
+  background: transparent;
+  border: none;
+  padding: 14px 22px;
+  color: #806b79;
+  font-size: 15px;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+}
+
+.plan-tabs button.active {
+  color: #583b50;
+  font-weight: 700;
+  border-bottom-color: #bd6e8c;
+}
+
+/* ---------------- TASK SUMMARY ---------------- */
+
+.task-summary {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.task-summary div {
+  background: white;
+  border: 1px solid #f0e2e7;
+  border-radius: 12px;
+  padding: 17px 24px;
+  min-width: 140px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.task-summary span {
+  color: #806b79;
+  font-size: 13px;
+}
+
+.task-summary strong {
+  font-size: 25px;
+}
+
+/* ---------------- DAILY TASK SECTIONS ---------------- */
+
+.task-day-section {
+  margin-bottom: 32px;
+  background: white;
+  border: 1px solid #f0e2e7;
+  border-radius: 14px;
+  padding: 22px;
+}
+
+.task-day-section > h2 {
+  font-size: 20px;
+  margin: 0 0 22px;
+}
+
+.task-group {
+  margin-bottom: 25px;
+}
+
+.task-group:last-child {
+  margin-bottom: 0;
+}
+
+.task-group h3 {
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.task-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px;
+  border: 1px solid #f1e5e9;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  background: #fffdfc;
+}
+
+.task-information {
+  flex: 1;
+}
+
+.task-information h4 {
+  font-size: 15px;
+  margin: 0 0 7px;
+  font-weight: 600;
+}
+
+.task-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  color: #8a7582;
+  font-size: 12px;
+}
+
+.task-type {
+  font-size: 18px;
+}
+
+/* ---------------- TASK CHECKBOX ---------------- */
+
+.task-checkbox {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.task-checkbox input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.custom-check {
+  width: 21px;
+  height: 21px;
+  border: 2px solid #bd6e8c;
+  border-radius: 6px;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.task-checkbox input:checked + .custom-check {
+  background: #bd6e8c;
+  border-color: #bd6e8c;
+}
+
+.task-checkbox input:checked + .custom-check::after {
+  content: "✓";
+  color: white;
+  display: block;
+  text-align: center;
+  line-height: 17px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.task-checkbox input:disabled + .custom-check {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+.task-completed {
+  background: #faf6f8;
+  opacity: 0.75;
+}
+
+.task-completed .task-information h4 {
+  text-decoration: line-through;
+  color: #927f8b;
+}
+
+.completed-group h3 {
+  color: #987b8c;
+}
+
+/* ---------------- TASKS TO PLAN LATER ---------------- */
+
+.postponed-section {
+  margin-top: 35px;
+}
+
+.postponed-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.postponed-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 25px;
+  padding: 20px;
+  background: #fff9f6;
+  border: 1px solid #f0e2e7;
+  border-radius: 12px;
+}
+
+.postponed-information {
+  flex: 1;
+  min-width: 0;
+}
+
+.postponed-information h4 {
+  font-size: 16px;
+  margin: 0 0 8px;
+  color: #583b50;
+}
+
+.postponed-information > p {
+  color: #806b79;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 0 0 12px;
+}
+
+.postponed-label {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #f8d8de;
+  color: #583b50;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* ---------------- RESCHEDULE FIELDS ---------------- */
+
+.postponed-actions {
+  width: 300px;
+  flex-shrink: 0;
+}
+
+.reschedule-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.reschedule-fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #583b50;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.reschedule-fields input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  background: white;
+  color: #583b50;
+  border: 1px solid #e7d5dd;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+.reschedule-fields input:focus {
+  border-color: #bd6e8c;
+  box-shadow: 0 0 0 3px rgba(189, 110, 140, 0.12);
+}
+
+.reschedule-fields input:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+/* ---------------- RESCHEDULE AND DISMISS BUTTONS ---------------- */
+
+.postponed-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.reschedule-button,
+.dismiss-button {
+  flex: 1;
+  padding: 11px 13px;
+  border: none;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.reschedule-button {
+  background: #583b50;
+  color: white;
+}
+
+.reschedule-button:hover {
+  background: #bd6e8c;
+}
+
+.dismiss-button {
+  background: #f8d8de;
+  color: #583b50;
+}
+
+.dismiss-button:hover {
+  background: #efbdca;
+}
+
+.reschedule-button:disabled,
+.dismiss-button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+/* ---------------- EMPTY STATES ---------------- */
+
+.no-tasks {
+  color: #9a8792;
+  font-size: 13px;
+  padding: 8px 0;
+}
+
+.tasks-empty {
+  text-align: center;
+  background: white;
+  border: 1px solid #f0e2e7;
+  border-radius: 14px;
+  padding: 55px 20px;
+  color: #806b79;
+}
+
+.tasks-empty h2 {
+  color: #583b50;
+  margin-bottom: 10px;
+}
+
+.tasks-empty p {
+  margin-bottom: 22px;
+}
+
+/* ---------------- RESPONSIVE DESIGN ---------------- */
+
+@media (max-width: 900px) {
+  .postponed-card {
+    flex-direction: column;
+  }
+
+  .postponed-actions {
+    width: 100%;
+  }
+}
+
+@media (max-width: 700px) {
+  .my-tasks-page {
+    padding: 30px 5%;
+  }
+
+  .tasks-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .tasks-header h1 {
+    font-size: 25px;
+  }
+
+  .task-summary {
+    gap: 10px;
+  }
+
+  .task-summary div {
+    min-width: 0;
+    flex: 1;
+    padding: 14px;
+  }
+
+  .task-day-section {
+    padding: 16px;
+  }
+
+  .wellness-focus-section,
+  .postponed-section {
+    padding: 17px;
+  }
+
+  .wellness-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .wellness-address-button,
+  .wellness-reactivate-button {
+    width: 100%;
+  }
+
+  .plan-tabs button {
+    padding: 12px 15px;
+    font-size: 14px;
+  }
+
+  .postponed-card {
+    padding: 15px;
+  }
+
+  .postponed-buttons {
+    flex-direction: column;
+  }
+
+  .reschedule-button,
+  .dismiss-button {
+    width: 100%;
+    padding: 12px;
+  }
+}

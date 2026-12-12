@@ -1,0 +1,148 @@
+
+.wellness-page {
+  min-height: 100vh;
+  background: #FFF9F6;
+  padding: 45px 7%;
+  color: #583B50;
+}
+
+.wellness-container {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.wellness-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.wellness-heading span {
+  color: #BD6E8C;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.wellness-heading h1 {
+  font-size: 34px;
+  margin: 12px 0;
+}
+
+.wellness-heading p,
+.section-description {
+  color: #806D79;
+  line-height: 1.6;
+}
+
+.wellness-card {
+  background: white;
+  border: 1px solid #F1DDE5;
+  border-radius: 16px;
+  padding: 28px;
+  margin-bottom: 22px;
+  box-shadow: 0 5px 20px rgba(88, 59, 80, 0.04);
+}
+
+.wellness-card h2 {
+  font-size: 21px;
+  margin: 0 0 8px;
+}
+
+.section-description {
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+.wellness-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 22px;
+}
+
+.wellness-field:last-child {
+  margin-bottom: 0;
+}
+
+.wellness-field label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.wellness-field small {
+  color: #806D79;
+  font-size: 12px;
+  margin: -3px 0 9px;
+}
+
+.wellness-field input,
+.wellness-field select {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #E8D5DE;
+  border-radius: 9px;
+  background: #FFFCFD;
+  color: #583B50;
+  font-size: 14px;
+  outline: none;
+}
+
+.wellness-field input:focus,
+.wellness-field select:focus {
+  border-color: #BD6E8C;
+  box-shadow: 0 0 0 3px rgba(189, 110, 140, 0.12);
+}
+
+.wellness-submit {
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  background: #BD6E8C;
+  color: white;
+  padding: 15px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.wellness-submit:hover {
+  background: #A95678;
+}
+
+.wellness-results {
+  margin-top: 25px;
+}
+
+.insight-item {
+  padding: 16px;
+  border-radius: 10px;
+  background: #FFF5F8;
+  margin: 14px 0;
+}
+
+.insight-item h3 {
+  font-size: 15px;
+  margin: 0 0 7px;
+}
+
+.insight-item p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #806D79;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .wellness-page {
+    padding: 30px 5%;
+  }
+
+  .wellness-heading h1 {
+    font-size: 27px;
+  }
+
+  .wellness-card {
+    padding: 20px;
+  }
+}
